@@ -1,0 +1,12 @@
+{
+  "name": "@stan/telegram",
+  "version": "2026.3.8",
+  "private": true,
+  "description": "Stan Telegram channel plugin",
+  "type": "module",
+  "stan": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

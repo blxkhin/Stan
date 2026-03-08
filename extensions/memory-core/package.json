@@ -1,0 +1,20 @@
+{
+  "name": "@stan/memory-core",
+  "version": "2026.3.8",
+  "private": true,
+  "description": "Stan core memory search plugin",
+  "type": "module",
+  "peerDependencies": {
+    "stan": ">=2026.3.2"
+  },
+  "peerDependenciesMeta": {
+    "stan": {
+      "optional": true
+    }
+  },
+  "stan": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@stan/google-gemini-cli-auth",
+  "version": "2026.3.8",
+  "private": true,
+  "description": "Stan Gemini CLI OAuth provider plugin",
+  "type": "module",
+  "stan": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="stan-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d76e"/>
+      <stop offset="35%" stop-color="#e8c542"/>
+      <stop offset="100%" stop-color="#c9a020"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="#0a0a0c"/>
+  <polygon points="60,12 73,43 107,47 82,71 88,105 60,89 32,105 38,71 13,47 47,43" fill="url(#stan-gradient)"/>
+  <text x="60" y="68" text-anchor="middle" dominant-baseline="central" font-family="Georgia,serif" font-size="48" font-weight="bold" font-style="italic" fill="#0a0a0c">S</text>
+</svg>

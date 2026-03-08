@@ -1,0 +1,12 @@
+{
+  "name": "@stan/copilot-proxy",
+  "version": "2026.3.8",
+  "private": true,
+  "description": "Stan Copilot Proxy provider plugin",
+  "type": "module",
+  "stan": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

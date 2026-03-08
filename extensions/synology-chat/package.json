@@ -1,0 +1,28 @@
+{
+  "name": "@stan/synology-chat",
+  "version": "2026.3.8",
+  "description": "Synology Chat channel plugin for Stan",
+  "type": "module",
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "stan": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "synology-chat",
+      "label": "Synology Chat",
+      "selectionLabel": "Synology Chat (Webhook)",
+      "docsPath": "/channels/synology-chat",
+      "docsLabel": "synology-chat",
+      "blurb": "Connect your Synology NAS Chat to Stan with full agent capabilities.",
+      "order": 90
+    },
+    "install": {
+      "npmSpec": "@stan/synology-chat",
+      "localPath": "extensions/synology-chat",
+      "defaultChoice": "npm"
+    }
+  }
+}
